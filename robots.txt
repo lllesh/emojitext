@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emoji-hover-text.framer.website/sitemap.xml
